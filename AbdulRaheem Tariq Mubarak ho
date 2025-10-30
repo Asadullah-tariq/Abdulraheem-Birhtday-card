@@ -1,0 +1,134 @@
+<!doctype html>
+
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>جنم دن مبارک — ABDULRAHEEM TARIQ</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Noto Nastaliq Urdu', serif;
+      background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+
+```
+header {
+  text-align: center;
+  padding: 50px 20px 20px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), transparent);
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #a78bfa;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #c7d2fe;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.card {
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  backdrop-filter: blur(6px);
+  text-align: center;
+  animation: fadeIn 2s ease;
+}
+
+.card h2 {
+  color: #c4b5fd;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.card p {
+  line-height: 1.8;
+  font-size: 1.2rem;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.dua {
+  margin-top: 20px;
+  background: linear-gradient(90deg, rgba(139,92,246,0.1), rgba(79,70,229,0.1));
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 5px solid #8b5cf6;
+  color: #cbd5e1;
+  font-size: 1.1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  background: linear-gradient(0deg, rgba(255,255,255,0.05), transparent);
+}
+
+.shine {
+  background: linear-gradient(90deg, #8b5cf6, #22d3ee, #8b5cf6);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 4s infinite linear;
+}
+
+@keyframes shine {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+```
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="shine">🎂 جنم دن مبارک، ABDULRAHEEM TARIQ 🎂</h1>
+    <p>ایک خواب جو سفید کوٹ میں سچ ہونے کا منتظر ہے</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>تیری منزل علم ہے، تیرا عزم ایمان ہے</h2>
+      <p>اے عبدالرحیم! تو وہ ستارہ ہے جو اپنی روشنی سے دوسروں کے دکھ مٹائے گا۔</p>
+      <p>ڈاکٹر بننے کی یہ خواہش تیری پہچان بنے، اور تیرا ہر قدم کامیابی کی طرف بڑھتا رہے۔</p>
+      <p>May your hands heal hearts, may your mind serve knowledge, and may your soul always shine in the light of truth.</p>
+
+```
+  <div class="dua">
+    <strong>دعا:</strong>
+    <p>اللّٰہ تجھے صحت، علم، حوصلہ اور عزت عطا فرمائے۔ تیرے خواب حقیقت بنیں، تیرے راستے آسان ہوں، اور تیرے والدین تجھ پر فخر کریں۔ آمین۔</p>
+  </div>
+</div>
+```
+
+  </main>
+
+  <footer>
+    — تمہارا دوست، جو تمہیں دنیا کی بلندیوں پر دیکھنا چاہتا ہے 🌙
+  </footer>
+</body>
+</html>
